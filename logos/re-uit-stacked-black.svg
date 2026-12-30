@@ -1,0 +1,17 @@
+<svg width="960" height="1020" viewBox="0 0 960 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M840 0H960V120H840V0Z" fill="black" />
+    <path d="M840 180H960V300H840V180Z" fill="black" />
+    <path d="M420 540H540V1020H420V540Z" fill="black" />
+    <path d="M420 360H540V480H420V360Z" fill="black" />
+    <path d="M300 360H360V480H300V360Z" fill="black" />
+    <path d="M600 360H960V480H600V360Z" fill="black" />
+    <path d="M600 540H720V1020H600V540Z" fill="black" />
+    <path
+        d="M120.004 360H0.00366211V900L120.005 1020L120.009 1020H360.004V900H169.708H169.707L120.004 850.296V360Z"
+        fill="black" />
+    <path
+        d="M0 0H60V150H245.423L300 95.4229V60H120V0H300H360V119.717L360.279 119.996L300 180.276V210V300H240V210H60V300H0V0Z"
+        fill="black" />
+    <path d="M420 300V0H780V180H480V240H780V300H420ZM480 120V60H720V120H480Z" fill-rule="evenodd"
+        clip-rule="evenodd" fill="black" />
+</svg>
