@@ -1,15 +1,14 @@
 <svg width="1560" height="660" viewBox="0 0 1560 660" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M420 120H540V240H420V120Z" fill="black" />
-    <path d="M420 420H540V540H420V420Z" fill="black" />
-    <path d="M1020 180H1140V660H1020V180Z" fill="black" />
-    <path d="M1020 0H1140V120H1020V0Z" fill="black" />
-    <path d="M900 0H960V120H900V0Z" fill="black" />
-    <path d="M1200 0H1560V120H1200V0Z" fill="black" />
-    <path d="M1200 180H1320V660H1200V180Z" fill="black" />
+    <path d="M420 120H480V180H540V240H420V120Z" fill="black" />
+    <path d="M420 420H540V540H480V480H420V420Z" fill="black" />
+    <path d="M1080 180H1200V660H1080V180Z" fill="black" />
+    <path d="M1080 0H1200V120H1080V0Z" fill="black" />
+    <path d="M900 0H1020V480H900V0Z" fill="black" />
     <path
         d="M0 0H60V150H245.423L300 95.4228V60H120V0H360V119.717L360.279 119.996L300 180.276V300H240V210H60V300H0V0Z"
         fill="black" />
     <path d="M0 660V360H360V540H60V600H360V660H0ZM60 420H300V480H60V420Z" fill-rule="evenodd"
         clip-rule="evenodd" fill="black" />
-    <path d="M600 0H720V490.297L769.703 540H960V660H720L600 540V0Z" fill="black" />
+    <path d="M600 0H720V490.297L769.703 540H1020V660H720L600 540V0Z" fill="black" />
+    <path d="M1260 0H1380H1560V120H1380V660H1260V120V0Z" fill="black" />
 </svg>
