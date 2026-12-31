@@ -16,7 +16,7 @@
   </p>
 </div>
 
-> **Lưu ý:** **Re:UIT** là dự án do sinh viên phát triển nhằm làm mới giao diện, cải thiện trải nghiệm người dùng cho hệ sinh thái web của Trường Đại học Công nghệ Thông tin – ĐHQG TP.HCM (UIT). Đây **không phải** ứng dụng hay kênh truyền thông chính thức của Trường Đại học Công nghệ Thông tin – ĐHQG TP.HCM.
+> **Lưu ý:** **Re:UIT** là dự án do sinh viên phát triển **độc lập**, mục tiêu là đổi mới giao diện, cải thiện trải nghiệm người dùng cho hệ sinh thái web của Trường Đại học Công nghệ Thông tin – ĐHQG TP.HCM (UIT). Đây **không phải** ứng dụng hay kênh truyền thông chính thức của Trường Đại học Công nghệ Thông tin – ĐHQG TP.HCM.
 
 ---
 
@@ -86,7 +86,7 @@ Thư mục [`./third-party/`](./third-party/) lưu tài nguyên **không thuộc
 
 - **Mô tả:** Biểu tượng (_monogram_) lồng ghép chữ **`WE`** và **`CODE`** của hệ thống chấm bài tự động Wecode.
 - **Quyền sở hữu & nguồn tham khảo:** Thiết kế gốc thuộc về tác giả / đơn vị vận hành Wecode — kho mã nguồn [`truongan/wecode-judge`](https://github.com/truongan/wecode-judge) (`TrườngAn PhạmNguyễn`, _fork_ từ [`mjnaderi/Sharif-Judge`](https://github.com/mjnaderi/Sharif-Judge)), tham khảo tại commit `3837ace`.
-- **Thay đổi đã thực hiện:** Vẽ lại hoàn toàn dạng vector từ phần _monogram_ trên ảnh PNG gốc độ phân giải thấp (phối 2 màu xám nhạt/trắng kèm thanh ngang và chữ `WE CODE` / `WeCode`); chuyển về **1 màu phẳng (đơn sắc)**, lược bỏ thanh ngang và dòng chữ đi kèm, thêm khe tách giữa `W`–`D`, khấc nhấn chữ `O` và chỉnh lại tỉ lệ thanh ngang chữ `E`. _(Ngày vẽ lại: —)_
+- **Thay đổi đã thực hiện:** Vẽ lại hoàn toàn dạng vector từ phần _monogram_ trên ảnh PNG gốc độ phân giải thấp (phối 2 màu xám nhạt/trắng kèm thanh ngang và chữ `WE CODE` / `WeCode`); chuyển về **1 màu phẳng (đơn sắc)**, lược bỏ thanh ngang và dòng chữ đi kèm, thêm khe tách giữa các chữ trong logo để dễ nhận dạng. _(Ngày vẽ lại: 31/12/2026)_
 - **Giấy phép & phạm vi:** Kho mã nguồn chứa đồng thời `GPL-3.0` (`LICENSE`) và `OSL-3.0` (`CI_LICENSE`, thường đi kèm CodeIgniter) nhưng không nêu rõ giấy phép áp dụng cho tệp logo gốc. Tệp SVG vẽ lại này **không** được phát hành theo `MIT` hay `CC BY-SA 4.0`; lưu ý Mục 4 của `OSL-3.0` loại trừ rõ việc cấp quyền nhãn hiệu (_trademark_).
 
 Chi tiết xem tại [`./third-party/README.md`](./third-party/README.md).
